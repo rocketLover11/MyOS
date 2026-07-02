@@ -1,0 +1,9 @@
+{
+    "C_Cpp.default.cStandard": "c17",
+    "files.associations": {
+        "*.h": "c",
+        "*.asm": "asm-collection"
+    },
+    "editor.formatOnSave": true,
+    "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: LLVM, IndentWidth: 4, TabWidth: 4 }"
+}

@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "i686-elf-gcc",
+            "compilerPath": "i686-elf-gcc",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-x86",
+            "includePath": [
+                "${workspaceFolder}/kernel/**",
+                "${workspaceFolder}/hal/**",
+                "${workspaceFolder}/drivers/**",
+                "${workspaceFolder}/include/**"
+            ],
+            "defines": [],
+            "compilerArgs": [
+                "-ffreestanding",
+                "-fno-stack-protector",
+                "-nostdlib"
+            ]
+        }
+    ],
+    "version": 4
+}

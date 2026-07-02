@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Kernel (QEMU)",
+            "type": "cppdbg",
+            "request": "launch",
+            "miDebuggerServerAddress": "localhost:3456",
+            "program": "${workspaceRoot}/build/kernel.elf",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/i686-elf-gdb",
+            "preLaunchTask": "run-qemu-debug",
+            "setupCommands": [
+                { "text": "set architecture i386" }
+            ]
+        }
+    ]
+}

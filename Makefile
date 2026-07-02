@@ -10,9 +10,7 @@ KERNEL_ELF  := $(BUILD_DIR)/kernel.elf
 LINKER_SCRIPT := linker.ld
 
 SRC_DIRS := kernel hal drivers
-# "." lets sources #include with full project-relative paths, e.g.
-# #include "hal/x86/ports.h" or "drivers/serial/serial.h" from anywhere.
-INC_DIRS := . include
+INC_DIRS := .
 
 # ==== Sources ====
 C_SRCS   := $(shell find $(SRC_DIRS) -name '*.c')

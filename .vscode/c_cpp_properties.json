@@ -7,7 +7,10 @@
             "cppStandard": "c++17",
             "intelliSenseMode": "gcc-x86",
             "includePath": [
-                "${workspaceFolder}/**"
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/hal/**",
+                "${workspaceFolder}/include/**",
+                "${workspaceFolder}/drivers/**"
             ],
             "defines": [],
             "compilerArgs": [
